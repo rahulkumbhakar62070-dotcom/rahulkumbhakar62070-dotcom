@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋Hi I`m Rahul kumar.<br>💻 Full Stack Developer |React+Bode.js+MongoDB<br>🚀 Building AI-powered MERN Stack Projects<br>⚡ Turning ideas into real-world applications.
+👋Hi I`m Rahul kumar.<br>💻 Full Stack Developer | React+ Node.js+ MongoDB<br>🚀 Building AI-powered MERN Stack Projects<br>⚡ Turning ideas into real-world applications.
 
 
 ## 🌐 Socials:
